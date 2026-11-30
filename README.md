@@ -37,7 +37,7 @@ Here are some ideas to get you started:
  
 ## 📫 Kontakt
  
-- **Email:** toompalu.helena@gmail.com
+- **Email:** toompalu.helena (at) gmail.com
 - **LinkedIn:** [linkedin.com/in/helenatoompalu](https://linkedin.com/in/helenatoompalu)
  
 ---
