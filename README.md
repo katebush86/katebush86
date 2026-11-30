@@ -33,7 +33,7 @@ I am studying in the **DACA (Data Analyst Career Accelerator)** program and buil
 ![NotebookLM](https://img.shields.io/badge/NotebookLM-1B6EF3?style=flat)
  
 - **SQL and Databases:** PostgreSQL, Supabase
-- **Programming Languages:** Python (pandas, plotly)
+- **Programming Languages:** Python (`pandas`, `plotly`)
 - **Visualisation:** Power BI, Streamlit
 - **Version Control:** Git, GitHub
  
