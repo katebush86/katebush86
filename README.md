@@ -14,30 +14,37 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Tere! 👋 Mina olen Helena Toompalu
+# Hello! 👋 I am Helena Toompalu
  
-## 🎯 Andmeanalüütiku karjääri algus
+## 🎯 Data Analyst Training
  
-Õpin hetkel **DACA (Data Analyst Career Accelerator)** programmis ja ehitan oma esimest professionaalset portfooliot.
+I am studying in the **DACA (Data Analyst Career Accelerator)** program and building my first learning portfolio on simulated data.
  
-## 🛠️ Tehnoloogiad, mida õpin
+## 🛠️ Technologies I am learning
  
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/-pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![NotebookLM](https://img.shields.io/badge/NotebookLM-1B6EF3?style=flat)
  
-- **Andmebaasid:** PostgreSQL, Supabase
-- **Programmeerimiskeeled:** Python (pandas, plotly)
-- **Visualiseerimine:** Power BI, Streamlit
-- **Versioonihaldus:** Git, GitHub
+- **SQL and Databases:** PostgreSQL, Supabase
+- **Programming Languages:** Python (pandas, plotly)
+- **Visualisation:** Power BI, Streamlit
+- **Version Control:** Git, GitHub
  
-## 📂 Projektid
+## 📂 Projects
  
-- [**DACA Portfoolio**](https://github.com/katebush86/daca-portfolio) - 11-nädalane õppeprojekt
+- [**DACA Portfoolio**](https://github.com/katebush86/daca-portfolio) - 11-week learning project
  
-## 📫 Kontakt
+## 📫 Contact
  
 - **Email:** toompalu.helena (at) gmail.com
+- **Location:** Tallinn, Estonia
 - **LinkedIn:** [linkedin.com/in/helenatoompalu](https://linkedin.com/in/helenatoompalu)
  
 ---
